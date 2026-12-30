@@ -1,0 +1,23 @@
+# Secrets & local data
+.env
+.streamlit/secrets.toml
+nexus.db
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Conda / venv
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
